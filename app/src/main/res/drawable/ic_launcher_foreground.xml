@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logotipo TechVersus: círculo com contorno laranja e "V" de dois traços (laranja e azul). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- círculo: centro (54,54), raio 30 -->
+    <path
+        android:fillColor="#FF201E1A"
+        android:strokeColor="#FFFFA640"
+        android:strokeWidth="2"
+        android:pathData="M54,24a30,30 0,1 1,0 60a30,30 0,1 1,0 -60z" />
+    <!-- traço esquerdo (laranja) -->
+    <path
+        android:strokeColor="#FFFFA640"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M40.2,42.6 L54,66" />
+    <!-- traço direito (azul) -->
+    <path
+        android:strokeColor="#FF6CC3FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M54,66 L67.8,42.6" />
+</vector>

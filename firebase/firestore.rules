@@ -1,0 +1,38 @@
+rules_version = '2';
+
+// Regras do Cloud Firestore do TechVersus (projeto techversus-c602a).
+//
+// Como aplicar: Console do Firebase > Firestore Database > Regras > colar este arquivo > Publicar.
+//
+// O app não tem login: todos podem LER o catálogo. Ninguém pode alterar nem apagar pelo app.
+// CRIAR documentos fica liberado só para a carga inicial (o build de depuração popula a base
+// vazia com o JSON de assets na primeira execução). Depois da carga, troque as duas linhas
+// "allow create: if categoriaValida(...)" e "allow create: if produtoValido(...)"
+// por "allow create: if false;" e publique de novo.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow create: if categoriaValida(request.resource.data);
+      allow update, delete: if false;
+
+      match /products/{productId} {
+        allow read: if true;
+        allow create: if produtoValido(request.resource.data);
+        allow update, delete: if false;
+      }
+    }
+
+    function categoriaValida(d) {
+      return d.name is string && d.name.size() <= 80
+        && d.criteria is list && d.criteria.size() >= 2 && d.criteria.size() <= 10
+        && d.pairwiseMatrix is list && d.pairwiseMatrix.size() == d.criteria.size() * d.criteria.size();
+    }
+
+    function produtoValido(d) {
+      return d.name is string && d.name.size() <= 80
+        && d.values is map && d.values.size() <= 10;
+    }
+  }
+}
