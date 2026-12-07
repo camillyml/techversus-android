@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tv_background">#FF151412</color>
+    <color name="tv_surface">#FF201E1A</color>
+    <color name="tv_primary">#FFFFA640</color>
+    <color name="tv_secondary">#FF6CC3FF</color>
+</resources>

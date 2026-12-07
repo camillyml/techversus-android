@@ -1,0 +1,407 @@
+{
+  "_comentario": "Dados ilustrativos do TechVersus (estrutura sugerida no enunciado: categories[] com criteria, pairwiseMatrix e products). Os mesmos dados são enviados ao Firestore quando a coleção 'categories' está vazia.",
+  "categories": [
+    {
+      "id": "notebooks_corporativos",
+      "name": "Notebooks Corporativos",
+      "description": "Hardware para frotas corporativas de TI.",
+      "tag": "TI / Hardware",
+      "icon": "laptop",
+      "criteria": [
+        {
+          "id": "price",
+          "name": "Preço",
+          "fullName": "Preço",
+          "shortName": "Preço",
+          "description": "Valor de compra em reais",
+          "type": "CUSTO",
+          "unit": "R$",
+          "unitShort": "R$",
+          "prefix": "R$ ",
+          "suffix": "",
+          "icon": "price",
+          "decimals": 0,
+          "step": 500,
+          "minValue": 0
+        },
+        {
+          "id": "performance",
+          "name": "Desempenho",
+          "fullName": "Desempenho (CPU/RAM)",
+          "shortName": "Desemp.",
+          "description": "CPU e RAM, em pontos",
+          "type": "BENEFICIO",
+          "unit": "pts",
+          "unitShort": "pts",
+          "prefix": "",
+          "suffix": " pts",
+          "icon": "performance",
+          "decimals": 0,
+          "step": 1,
+          "minValue": 0
+        },
+        {
+          "id": "battery",
+          "name": "Bateria",
+          "fullName": "Bateria",
+          "shortName": "Bateria",
+          "description": "Autonomia em horas de uso",
+          "type": "BENEFICIO",
+          "unit": "horas",
+          "unitShort": "h",
+          "prefix": "",
+          "suffix": " h",
+          "icon": "battery",
+          "decimals": 1,
+          "step": 0.5,
+          "minValue": 0
+        },
+        {
+          "id": "weight",
+          "name": "Peso",
+          "fullName": "Peso",
+          "shortName": "Peso",
+          "description": "Peso do equipamento em quilos",
+          "type": "CUSTO",
+          "unit": "kg",
+          "unitShort": "kg",
+          "prefix": "",
+          "suffix": " kg",
+          "icon": "weight",
+          "decimals": 1,
+          "step": 0.1,
+          "minValue": 0
+        },
+        {
+          "id": "quality",
+          "name": "Qualidade",
+          "fullName": "Qualidade de construção",
+          "shortName": "Qualid.",
+          "description": "Qualidade de construção",
+          "type": "BENEFICIO",
+          "unit": "nota 1-10",
+          "unitShort": "1-10",
+          "prefix": "",
+          "suffix": "/10",
+          "icon": "quality",
+          "decimals": 0,
+          "step": 1,
+          "minValue": 1,
+          "maxValue": 10
+        }
+      ],
+      "pairwiseMatrix": [
+        [
+          1.0,
+          2.0,
+          1.0,
+          4.0,
+          5.0
+        ],
+        [
+          0.5,
+          1.0,
+          3.0,
+          2.0,
+          3.0
+        ],
+        [
+          1.0,
+          0.3333333333,
+          1.0,
+          3.0,
+          2.0
+        ],
+        [
+          0.25,
+          0.5,
+          0.3333333333,
+          1.0,
+          2.0
+        ],
+        [
+          0.2,
+          0.3333333333,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ],
+      "products": [
+        {
+          "id": "notebook_a",
+          "name": "Notebook A",
+          "subtitle": "Workstation",
+          "model": "NT-WS95",
+          "manufacturer": "Nordtec",
+          "summary": "Desempenho máximo para modelagem e renderização.",
+          "description": "Pensado para modelagem 3D e renderização, com foco em desempenho e em qualidade de construção.",
+          "highlights": "16 núcleos · 64 GB RAM",
+          "imageUrl": "",
+          "values": {
+            "price": 15000,
+            "performance": 95,
+            "battery": 8,
+            "weight": 2.4,
+            "quality": 9
+          }
+        },
+        {
+          "id": "notebook_b",
+          "name": "Notebook B",
+          "subtitle": "Ultrabook",
+          "model": "UB-AIR14",
+          "manufacturer": "Lumio",
+          "summary": "Bateria longa e alta portabilidade.",
+          "description": "Leve e com bateria para o dia todo, ideal para quem trabalha em trânsito e em reuniões.",
+          "highlights": "10 núcleos · 24 GB RAM",
+          "imageUrl": "",
+          "values": {
+            "price": 12000,
+            "performance": 82,
+            "battery": 15,
+            "weight": 1.2,
+            "quality": 8
+          }
+        },
+        {
+          "id": "notebook_c",
+          "name": "Notebook C",
+          "subtitle": "Intermediário",
+          "model": "MD-15E",
+          "manufacturer": "Kora",
+          "summary": "Bom custo-benefício para o dia a dia.",
+          "description": "Equilíbrio entre preço e desempenho para tarefas de escritório e desenvolvimento leve.",
+          "highlights": "8 núcleos · 16 GB RAM",
+          "imageUrl": "",
+          "values": {
+            "price": 6000,
+            "performance": 70,
+            "battery": 7,
+            "weight": 1.8,
+            "quality": 7
+          }
+        },
+        {
+          "id": "notebook_d",
+          "name": "Notebook D",
+          "subtitle": "Robustez",
+          "model": "RB-X14",
+          "manufacturer": "Ferrum",
+          "summary": "Resistente a quedas, água e poeira.",
+          "description": "Construção reforçada e tela de alta resolução para uso em campo e em ambientes exigentes.",
+          "highlights": "6 núcleos · 16 GB RAM",
+          "imageUrl": "",
+          "values": {
+            "price": 9000,
+            "performance": 55,
+            "battery": 9,
+            "weight": 3.1,
+            "quality": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "smartphones_premium",
+      "name": "Smartphones Premium",
+      "description": "Aparelhos de ponta: custo e desempenho.",
+      "tag": "Tecnologia / Consumo",
+      "icon": "smartphone",
+      "criteria": [
+        {
+          "id": "price",
+          "name": "Preço",
+          "fullName": "Preço de venda",
+          "shortName": "Preço",
+          "description": "Preço de venda em reais",
+          "type": "CUSTO",
+          "unit": "R$",
+          "unitShort": "R$",
+          "prefix": "R$ ",
+          "suffix": "",
+          "icon": "price",
+          "decimals": 0,
+          "step": 100,
+          "minValue": 0
+        },
+        {
+          "id": "performance",
+          "name": "Desempenho",
+          "fullName": "Desempenho (Geekbench)",
+          "shortName": "Desemp.",
+          "description": "Pontuação no Geekbench",
+          "type": "BENEFICIO",
+          "unit": "pts",
+          "unitShort": "pts",
+          "prefix": "",
+          "suffix": " pts",
+          "icon": "performance",
+          "decimals": 0,
+          "step": 100,
+          "minValue": 0
+        },
+        {
+          "id": "camera",
+          "name": "Câmeras",
+          "fullName": "Qualidade das câmeras",
+          "shortName": "Câmeras",
+          "description": "Qualidade das câmeras, de 1 a 10",
+          "type": "BENEFICIO",
+          "unit": "nota 1-10",
+          "unitShort": "1-10",
+          "prefix": "",
+          "suffix": "/10",
+          "icon": "camera",
+          "decimals": 0,
+          "step": 1,
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "id": "battery",
+          "name": "Bateria",
+          "fullName": "Autonomia de bateria",
+          "shortName": "Bateria",
+          "description": "Capacidade da bateria em mAh",
+          "type": "BENEFICIO",
+          "unit": "mAh",
+          "unitShort": "mAh",
+          "prefix": "",
+          "suffix": " mAh",
+          "icon": "battery",
+          "decimals": 0,
+          "step": 100,
+          "minValue": 0
+        },
+        {
+          "id": "storage",
+          "name": "Armazenamento",
+          "fullName": "Armazenamento interno",
+          "shortName": "Armaz.",
+          "description": "Espaço interno em GB",
+          "type": "BENEFICIO",
+          "unit": "GB",
+          "unitShort": "GB",
+          "prefix": "",
+          "suffix": " GB",
+          "icon": "storage",
+          "decimals": 0,
+          "step": 64,
+          "minValue": 0
+        }
+      ],
+      "pairwiseMatrix": [
+        [
+          1.0,
+          2.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        [
+          0.5,
+          1.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.5,
+          1.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        [
+          0.3333333333,
+          0.5,
+          0.5,
+          1.0,
+          2.0
+        ],
+        [
+          0.25,
+          0.3333333333,
+          0.3333333333,
+          0.5,
+          1.0
+        ]
+      ],
+      "products": [
+        {
+          "id": "smartphone_a",
+          "name": "Smartphone A",
+          "subtitle": "Flagship",
+          "model": "OR-X1 Pro",
+          "manufacturer": "Orbia",
+          "summary": "Topo de linha em desempenho e armazenamento.",
+          "description": "Processador de última geração, tela com alta taxa de atualização e muito espaço para arquivos.",
+          "highlights": "512 GB · 5.000 mAh",
+          "imageUrl": "",
+          "values": {
+            "price": 8500,
+            "performance": 7200,
+            "camera": 8,
+            "battery": 5000,
+            "storage": 512
+          }
+        },
+        {
+          "id": "smartphone_b",
+          "name": "Smartphone B",
+          "subtitle": "Foco em câmera",
+          "model": "LX-C9",
+          "manufacturer": "Lenza",
+          "summary": "Câmeras de destaque para foto e vídeo.",
+          "description": "Conjunto de câmeras avançado, com zoom óptico e boa captura em pouca luz.",
+          "highlights": "256 GB · câmeras 9/10",
+          "imageUrl": "",
+          "values": {
+            "price": 7000,
+            "performance": 6100,
+            "camera": 9,
+            "battery": 4700,
+            "storage": 256
+          }
+        },
+        {
+          "id": "smartphone_c",
+          "name": "Smartphone C",
+          "subtitle": "Custo-benefício",
+          "model": "NV-5",
+          "manufacturer": "Nuvo",
+          "summary": "Equilíbrio entre preço e recursos.",
+          "description": "Bom conjunto de recursos para o dia a dia por um preço acessível.",
+          "highlights": "128 GB · 4.500 mAh",
+          "imageUrl": "",
+          "values": {
+            "price": 2800,
+            "performance": 3900,
+            "camera": 6,
+            "battery": 4500,
+            "storage": 128
+          }
+        },
+        {
+          "id": "smartphone_d",
+          "name": "Smartphone D",
+          "subtitle": "Foco em bateria",
+          "model": "VT-MAX",
+          "manufacturer": "Voltis",
+          "summary": "Autonomia de sobra para usar o dia todo.",
+          "description": "Bateria de alta capacidade e carregamento rápido para quem passa o dia longe da tomada.",
+          "highlights": "256 GB · 6.000 mAh",
+          "imageUrl": "",
+          "values": {
+            "price": 4500,
+            "performance": 4600,
+            "camera": 7,
+            "battery": 6000,
+            "storage": 256
+          }
+        }
+      ]
+    }
+  ]
+}
