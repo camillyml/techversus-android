@@ -137,7 +137,7 @@
           "summary": "Desempenho máximo para modelagem e renderização.",
           "description": "Pensado para modelagem 3D e renderização, com foco em desempenho e em qualidade de construção.",
           "highlights": "16 núcleos · 64 GB RAM",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/notebook_a.jpg",
           "values": {
             "price": 15000,
             "performance": 95,
@@ -155,7 +155,7 @@
           "summary": "Bateria longa e alta portabilidade.",
           "description": "Leve e com bateria para o dia todo, ideal para quem trabalha em trânsito e em reuniões.",
           "highlights": "10 núcleos · 24 GB RAM",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/notebook_b.jpg",
           "values": {
             "price": 12000,
             "performance": 82,
@@ -173,7 +173,7 @@
           "summary": "Bom custo-benefício para o dia a dia.",
           "description": "Equilíbrio entre preço e desempenho para tarefas de escritório e desenvolvimento leve.",
           "highlights": "8 núcleos · 16 GB RAM",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/notebook_c.jpg",
           "values": {
             "price": 6000,
             "performance": 70,
@@ -191,7 +191,7 @@
           "summary": "Resistente a quedas, água e poeira.",
           "description": "Construção reforçada e tela de alta resolução para uso em campo e em ambientes exigentes.",
           "highlights": "6 núcleos · 16 GB RAM",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/notebook_d.jpg",
           "values": {
             "price": 9000,
             "performance": 55,
@@ -338,7 +338,7 @@
           "summary": "Topo de linha em desempenho e armazenamento.",
           "description": "Processador de última geração, tela com alta taxa de atualização e muito espaço para arquivos.",
           "highlights": "512 GB · 5.000 mAh",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/smartphone_a.jpg",
           "values": {
             "price": 8500,
             "performance": 7200,
@@ -356,7 +356,7 @@
           "summary": "Câmeras de destaque para foto e vídeo.",
           "description": "Conjunto de câmeras avançado, com zoom óptico e boa captura em pouca luz.",
           "highlights": "256 GB · câmeras 9/10",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/smartphone_b.jpg",
           "values": {
             "price": 7000,
             "performance": 6100,
@@ -374,7 +374,7 @@
           "summary": "Equilíbrio entre preço e recursos.",
           "description": "Bom conjunto de recursos para o dia a dia por um preço acessível.",
           "highlights": "128 GB · 4.500 mAh",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/smartphone_c.jpg",
           "values": {
             "price": 2800,
             "performance": 3900,
@@ -392,7 +392,7 @@
           "summary": "Autonomia de sobra para usar o dia todo.",
           "description": "Bateria de alta capacidade e carregamento rápido para quem passa o dia longe da tomada.",
           "highlights": "256 GB · 6.000 mAh",
-          "imageUrl": "",
+          "imageUrl": "https://raw.githubusercontent.com/camillyml/techversus-android/main/docs/fotos/smartphone_d.jpg",
           "values": {
             "price": 4500,
             "performance": 4600,
